@@ -12,4 +12,4 @@ Proyecto construido con **Next.js + React + TypeScript**. Incluye comunidad gast
 
 ### Vercel link:
 
-[finproyecto](https://.vercel.app/)
+[finproyecto](https://finproyecto.vercel.app/)
