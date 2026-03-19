@@ -28,3 +28,12 @@ Como usuario, quiero cambiar el idioma de la interfaz entre **español, inglés 
 
 ### HU11
 Como usuario, quiero generar un **plan nutricional especializado** con OpenAI usando altura, peso y objetivos alimentarios.
+
+**Incluye:**
+- nueva página `/ia`
+- formulario con altura, peso, edad opcional, actividad, preferencias y restricciones
+- validación para evitar objetivos extremos o riesgosos
+- llamada server-side a `/api/nutrition-plan`
+- integración con la API de OpenAI mediante `OPENAI_API_KEY`
+- modo demo automático (mockup) si la API key no está configurada
+- modo demo forzado con `USE_AI_MOCK=true`
