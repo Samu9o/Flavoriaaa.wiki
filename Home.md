@@ -1,4 +1,6 @@
-Welcome to the Flavoriaaa wiki!
+# Flavoria Market - comunidad, marketplace, idiomas e IA nutricional
+
+Proyecto construido con **Next.js + React + TypeScript**. Incluye comunidad gastronómica, marketplace entre cuentas, mapa de tendencias de Bogotá y una sección de IA para generar planes nutricionales con la API de OpenAI.
 
 ### Integrantes:
 
